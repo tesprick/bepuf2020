@@ -1,0 +1,23 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Data files (too large for GitHub)
+data/*.csv
+data/*.sas7bdat
+
+# Output files (can be regenerated)
+output/*.png
+output/*.csv
+output/*.txt
+output/*.pdf
+output/*.html
+
+# System files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# R Environment Variables
+.Renviron
